@@ -62,3 +62,7 @@ Claude Code picks the skill up on the next session. Ask for a brand book, brand 
 
 - A brand book carries a real organisation's branding. Keep the output as local files unless the company has agreed to publish it.
 - Proposals (taglines, extended palettes, rewrites) are labelled as such in the book, and the delivery report lists what the company must confirm.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
