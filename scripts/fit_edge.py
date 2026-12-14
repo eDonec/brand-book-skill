@@ -75,7 +75,7 @@ def main():
     ap.add_argument("--tol", type=float, default=90)
     ap.add_argument("--scale", type=float, default=1, help="divide output coordinates by this")
     ap.add_argument("--curve", action="store_true", help="fit a cubic instead of a line")
-    ap.add_argument("--max-err", type=float, help="error that means split the box; default the larger of 1.5 px and 0.4% of the edge length")
+    ap.add_argument("--max-err", type=float, help="error that means split the box; default the larger of 1.5 px and 0.4%% of the edge length")
     ap.add_argument("--meet", help="another line as x0,y0,x1,y1 in output units; prints where the fitted line crosses it, for a sharp join")
     a = ap.parse_args()
     p = edge_points(a)
